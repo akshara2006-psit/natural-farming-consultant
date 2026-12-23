@@ -1,6 +1,12 @@
 streamlit
-google-genai
 groq
-streamlit-mic-recorder
+google-genai
+langchain
+langchain-core
+langchain-groq
+langchain-community
+langgraph
+chromadb
 gTTS
 requests
+streamlit-mic-recorder
